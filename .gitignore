@@ -1,0 +1,12 @@
+# Secrets: keys and database links live only in Vercel settings
+.env
+.env.*
+
+# Dependencies and local tooling
+node_modules/
+.vercel/
+
+# Logs and system files
+*.log
+.DS_Store
+Thumbs.db
